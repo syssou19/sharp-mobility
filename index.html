@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#0a0e14"><title>SHARP MOBILITY</title><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0e14;--c:#121821;--c2:#1a222e;--t:#e8edf2;--t2:#8a97a6;--a:#38bdf8;--a2:#7dd3fc;--ac:#0ea5e9;--al:rgba(56,189,248,.10);--b:#222c39;--ok:#34d399;--w:#fbbf24;--rd:#f87171;--sh:0 4px 20px rgba(0,0,0,.4)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--t);min-height:100vh;-webkit-tap-highlight-color:transparent;padding-bottom:40px;overflow-x:hidden}
+h1,h2,h3,.lb{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:1px}
+.ct{max-width:520px;margin:0 auto;padding:0 12px}
+.tb{position:sticky;top:0;z-index:100;background:rgba(10,14,20,.92);backdrop-filter:blur(10px);padding:13px 14px;display:flex;align-items:center;gap:10px;color:var(--t);border-bottom:1px solid var(--b)}
+.tb h1{font-size:15px;letter-spacing:3px;color:var(--a);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700}
+.tb .bk{background:none;border:none;color:var(--t);font-size:24px;cursor:pointer;padding:2px 6px;line-height:1}
+.tb .ph{font-family:'Oswald',sans-serif;font-size:10px;letter-spacing:1px;color:var(--t2);background:var(--c2);padding:4px 9px;border-radius:3px;white-space:nowrap}
+.ih{background:linear-gradient(150deg,#0a0e14 0%,#10212e 60%,#0a0e14 100%);padding:44px 20px 38px;text-align:center;margin:0 -12px 22px;position:relative;border-bottom:1px solid var(--b)}
+.ih::after{content:'';position:absolute;bottom:-1px;left:50%;transform:translateX(-50%);width:80px;height:2px;background:linear-gradient(90deg,transparent,var(--a),transparent)}
+.ih h1{font-size:36px;letter-spacing:6px;margin-bottom:6px;font-weight:700;background:linear-gradient(90deg,#7dd3fc,#38bdf8,#0ea5e9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.ih .su{font-size:12px;color:var(--t2);letter-spacing:3px;text-transform:uppercase}
+.ih .tg{font-size:11px;color:var(--a);letter-spacing:2px;margin-top:14px;font-family:'Oswald',sans-serif}
+.is{background:var(--c);border:1px solid var(--b);border-left:3px solid var(--a);padding:15px;margin-bottom:11px;border-radius:0 6px 6px 0}
+.is h3{font-size:13px;color:var(--a);margin-bottom:9px;letter-spacing:1.5px}
+.is p,.is li{font-size:13px;line-height:1.65;color:var(--t2)}
+.is ul{padding-left:16px;margin-top:4px}
+.is li{margin-bottom:5px}
+.is b{color:var(--t)}
+.kp{color:var(--a2);font-weight:600}
+.is.warn{border-left-color:var(--rd)}
+.is.warn h3{color:var(--rd)}
+.ag{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin:12px 0}
+.ai2{background:var(--al);border:1px solid rgba(56,189,248,.18);padding:9px 6px;text-align:center;font-family:'Oswald',sans-serif;font-size:10px;letter-spacing:.5px;color:var(--a2);border-radius:4px}
+.sb{display:block;width:100%;background:linear-gradient(90deg,var(--ac),var(--a));color:#04121c;border:none;font-family:'Oswald',sans-serif;font-size:16px;letter-spacing:3px;padding:16px;margin-top:12px;cursor:pointer;text-transform:uppercase;border-radius:6px;font-weight:700}
+.sb:active{opacity:.85}
+.sb.alt{background:var(--c2);color:var(--a);border:1px solid var(--b)}
+.wg{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:14px 0}
+.wc{background:var(--c);border:1px solid var(--b);padding:17px 8px;text-align:center;cursor:pointer;border-radius:8px;transition:all .15s;position:relative}
+.wc:active{transform:scale(.96);border-color:var(--a)}
+.wc .wn{font-family:'Oswald',sans-serif;font-size:24px;color:var(--a);font-weight:700;line-height:1}
+.wc .wl{font-size:8.5px;color:var(--t2);letter-spacing:.5px;text-transform:uppercase;margin-top:6px}
+.wc.p2{border-color:var(--a2)}
+.wc.p3{border-color:var(--ok)}.wc.p3 .wn{color:var(--ok)}
+.wc .wdk{position:absolute;top:5px;right:7px;font-size:10px;color:var(--ok)}
+.stt{font-family:'Oswald',sans-serif;font-size:13px;letter-spacing:2px;color:var(--a);margin:20px 0 10px;padding-bottom:7px;border-bottom:1px solid var(--b)}
+.dg{display:flex;flex-direction:column;gap:9px;padding:10px 0}
+.dc{background:var(--c);border:1px solid var(--b);border-left:4px solid var(--a);padding:15px 16px;display:flex;align-items:center;gap:12px;cursor:pointer;border-radius:0 8px 8px 0;transition:all .15s}
+.dc:active{background:var(--c2)}
+.dc.d2{border-left-color:var(--a2)}
+.dc.d3{border-left-color:var(--ok)}
+.dc.d4{border-left-color:var(--w)}
+.dc .dn{font-family:'Oswald',sans-serif;font-size:14px;font-weight:600;flex:1;letter-spacing:.5px}
+.dc .dd{font-size:11px;color:var(--t2);margin-top:2px}
+.dc .dk{color:var(--ok);font-size:18px}
+.dc .dopt{font-size:8px;background:rgba(251,191,36,.15);color:var(--w);padding:2px 6px;border-radius:3px;font-family:'Oswald',sans-serif;letter-spacing:1px}
+.br{background:linear-gradient(135deg,#10212e,#0a0e14);border:1px solid var(--b);padding:15px;margin:0 0 14px;border-radius:8px;border-top:2px solid var(--a)}
+.br h3{font-size:12px;color:var(--a);letter-spacing:2px;margin-bottom:8px}
+.br p{font-size:13px;line-height:1.7;color:var(--t2)}
+.fb2{background:linear-gradient(135deg,var(--c),var(--c2));border:1px solid var(--b);border-left:3px solid var(--a);padding:13px 15px;margin-bottom:14px;border-radius:0 8px 8px 0}
+.fb2.d2{border-left-color:var(--a2)}.fb2.d3{border-left-color:var(--ok)}.fb2.d4{border-left-color:var(--w)}
+.fb2 .fl{font-size:10px;letter-spacing:2px;color:var(--a);font-family:'Oswald',sans-serif;margin-bottom:5px}
+.fb2.d2 .fl{color:var(--a2)}.fb2.d3 .fl{color:var(--ok)}.fb2.d4 .fl{color:var(--w)}
+.fb2 .ft2{font-size:13px;color:var(--t2);line-height:1.55}
+.ec{background:var(--c);margin-bottom:9px;border:1px solid var(--b);border-radius:8px;overflow:hidden;transition:opacity .3s}
+.ec.done{opacity:.5;border-color:rgba(52,211,153,.3)}
+.eh{padding:13px 14px;display:flex;align-items:center;gap:11px;cursor:pointer}
+.eck{width:22px;height:22px;min-width:22px;border-radius:6px;border:2px solid var(--b);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.eck svg{width:13px;height:13px;opacity:0;transform:scale(.5);transition:all .2s;stroke:#04121c;stroke-width:3.5;fill:none}
+.ec.done .eck{background:var(--ok);border-color:var(--ok)}
+.ec.done .eck svg{opacity:1;transform:scale(1)}
+.ei2{flex:1;min-width:0}
+.en{font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;letter-spacing:.5px;line-height:1.25}
+.erx{font-size:11px;color:var(--a2);margin-top:3px;font-weight:500}
+.eq{font-size:10px;color:var(--t2);margin-top:2px}
+.eX{width:24px;height:24px;display:flex;align-items:center;justify-content:center;color:var(--t2);font-size:11px;transition:transform .2s;flex-shrink:0}
+.ec.op .eX{transform:rotate(180deg)}
+.eb{padding:0 14px 14px;display:none}
+.eb.op{display:block}
+.est{font-family:'Oswald',sans-serif;font-size:10px;letter-spacing:1.5px;color:var(--a);margin:10px 0 5px}
+.est:first-child{margin-top:2px}
+.ht{font-size:12px;color:var(--t2);line-height:1.6;margin-bottom:6px}
+.ht strong{color:var(--t)}
+.why{font-size:12px;color:var(--a2);line-height:1.55;background:var(--al);padding:9px 11px;margin-bottom:8px;border-left:2px solid var(--a);border-radius:0 4px 4px 0}
+.why strong{color:var(--a)}
+.cu{font-size:11.5px;color:var(--w);line-height:1.5;background:rgba(251,191,36,.07);padding:8px 10px;margin-bottom:8px;border-left:2px solid var(--w);border-radius:0 4px 4px 0}
+.cau{font-size:11.5px;color:var(--rd);line-height:1.5;background:rgba(248,113,113,.07);padding:8px 10px;margin-bottom:8px;border-left:2px solid var(--rd);border-radius:0 4px 4px 0}
+.tgs{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px}
+.tg2{font-size:10px;color:var(--ok);background:rgba(52,211,153,.1);padding:2px 7px;border-radius:3px;font-weight:600}
+.rx2{background:var(--c2);padding:10px 11px;margin-bottom:8px;border:1px solid var(--b);border-radius:5px}
+.rx2 .lb{font-size:10px;color:var(--a);letter-spacing:1px;margin-bottom:5px;font-family:'Oswald',sans-serif}
+.rx2 .rv{font-family:'Oswald',sans-serif;font-size:14px;font-weight:600;color:var(--t)}
+.rx2 .nt{font-size:11px;color:var(--t2);margin-top:4px;line-height:1.4}
+.evid{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--a);text-decoration:none;font-weight:600;padding:6px 10px;border-radius:5px;background:var(--al);margin-top:2px}
+.ln{width:100%;border:1px solid var(--b);background:var(--bg);color:var(--t);padding:8px;font-family:'Inter',sans-serif;font-size:12px;resize:vertical;min-height:36px;outline:none;margin-top:8px;border-radius:4px}
+.ln:focus{border-color:var(--a)}
+.cb{display:block;width:100%;background:var(--ok);color:#04121c;border:none;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:2px;padding:14px;margin-top:16px;cursor:pointer;border-radius:6px;font-weight:600}
+.cb:active{opacity:.85}
+.cb.exp{background:var(--c2);color:var(--a);border:1px solid var(--a)}
+.scc{text-align:center;padding:16px;margin-bottom:12px;background:rgba(52,211,153,.08);border:1px solid rgba(52,211,153,.3);border-radius:8px;display:none}
+.scc.on{display:block}
+.scc .si2{font-size:22px}
+.scc .st2{font-family:'Oswald',sans-serif;font-size:13px;color:var(--ok);letter-spacing:1px;margin-top:3px}
+.hd{display:none!important}
+.fi{animation:fi .25s ease}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.otb{width:100%;border-collapse:collapse;font-size:12px;margin:8px 0}
+.otb th{background:var(--c2);color:var(--a);padding:7px 8px;text-align:left;font-family:'Oswald',sans-serif;font-size:10px;letter-spacing:1px;border-bottom:1px solid var(--b)}
+.otb td{padding:7px 8px;border-bottom:1px solid var(--b);color:var(--t2)}
+.otb td b{color:var(--t)}
+.tin{width:100%;border:1px solid var(--b);background:var(--bg);color:var(--t);padding:8px;font-family:'Oswald',sans-serif;font-size:13px;outline:none;border-radius:4px;text-align:center}
+.tin:focus{border-color:var(--a)}
+.thr{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--b);font-size:12px;color:var(--t2)}
+</style></head><body>
+<div class="tb"><button class="bk hd" id="bkB" onclick="goBack()">‹</button><h1 id="tT">SHARP MOBILITY</h1><span class="ph hd" id="phB"></span></div>
+<div class="ct" id="app"></div>
+<script>
+const Y=q=>"https://www.youtube.com/results?search_query="+encodeURIComponent(q+" technique");
+const DN=['','JOUR 1','JOUR 2','JOUR 3','JOUR 4'];
+const DSUB=['','Hanches 3D & Déhanché','Dos & Symétrie','Chaîne post. & Nerf','Flow & Overhead'];
+const PH=['','PHASE 1 · ACTIVATION','PHASE 1 · ACTIVATION','PHASE 2 · MOBILITÉ ACTIVE','PHASE 2 · MOBILITÉ ACTIVE','PHASE 3 · INTÉGRATION','PHASE 3 · INTÉGRATION'];
+const LS='sharpmob_';
+let S={p:'intro',w:1,d:1,oEx:null};
+function sv(k,v){try{localStorage.setItem(LS+k,JSON.stringify(v))}catch(e){}}
+function ld(k,d){try{let v=localStorage.getItem(LS+k);return v?JSON.parse(v):d}catch(e){return d}}
+function gN(w,d,ei){return ld('n_'+w+'_'+d+'_'+ei,'')}
+function sN(w,d,ei,v){sv('n_'+w+'_'+d+'_'+ei,v)}
+function gCk(w,d,ei){return ld('ck_'+w+'_'+d+'_'+ei,false)}
+function sCk(w,d,ei,v){sv('ck_'+w+'_'+d+'_'+ei,v)}
+function gT(id){return ld('test_'+id,[])}
+function sT(id,arr){sv('test_'+id,arr)}
+function nav(p,ps){ps=ps||{};S=Object.assign({},S,{p:p},ps,{oEx:null});render();window.scrollTo(0,0)}
+function goBack(){S.p==='day'?nav('days',{w:S.w}):S.p==='days'?nav('weeks'):S.p==='weeks'?nav('intro'):S.p==='goals'?nav('intro'):nav('intro')}
+function tEx(id){S.oEx=S.oEx===id?null:id;document.querySelectorAll('.eb').forEach(function(e){e.classList.remove('op')});document.querySelectorAll('.ec').forEach(function(e){e.classList.remove('op')});var el=document.getElementById(id);var c=document.getElementById('c'+id);if(el&&S.oEx===id){el.classList.add('op');if(c)c.classList.add('op')}}
+function Wk(a){var r={};a.forEach(function(x){r[x[0]]={rx:x[1],note:x[2]||''}});return r}
+function phaseOf(w){return w<=2?1:w<=4?2:3}
+
+var BF={
+1:'<span class="kp">PHASE 1 — ACTIVATION & CONSCIENCE.</span> On réveille les muscles endormis (moyen fessier, core profond), on mobilise le nerf en douceur, on installe la conscience du bassin. Pas de charge. Note ton point de départ aux tests. <b>La règle qui change tout : traque ta posture assis/debout toute la journée.</b>',
+2:'<span class="kp">PHASE 1 — ACTIVATION.</span> Tu commences à sentir le déhanché venir et le dos se détendre. Continue de soigner la qualité plutôt que l\'amplitude. Refais les tests en fin de semaine 2.',
+3:'<span class="kp">PHASE 2 — MOBILITÉ ACTIVE.</span> On passe à la mobilité active et au renforcement léger : élastiques, KB léger (8kg), tenues plus longues. Le déhanché devient une vraie dissociation. Le suitcase carry passe en marche.',
+4:'<span class="kp">PHASE 2 — MOBILITÉ ACTIVE.</span> Amplitudes qui s\'ouvrent. Le hinge devient automatique. <b>Cale bien tes séances autour de SHARP : J3 loin du vendredi, pas de carries le mercredi (grip).</b>',
+5:'<span class="kp">PHASE 3 — INTÉGRATION.</span> On intègre dans des patterns fonctionnels : cuban walk complet, PAILs/RAILs, hinge-to-carry, single leg RDL. Tout se connecte. Charge toujours légère (SHARP fait le gros du boulot).',
+6:'<span class="kp">PHASE 3 — INTÉGRATION.</span> Dernière semaine. Refais TOUS les tests et compare à la semaine 1. Le déhanché, le dos, les ischios, l\'asymétrie : mesure le chemin parcouru. Ensuite, garde 2-3 exercices clés en entretien à vie.'};
+
+// ============ DAYS ============
+var DAYS=[
+// ===== JOUR 1 — HANCHES 3D & DÉHANCHÉ =====
+{day:1,nm:'HANCHES 3D & DÉHANCHÉ',foc:'Mobilité de hanche dans tous les plans + dissociation du bassin. Le cœur de ton "déhanché" (salsa, esquives boxe) et la base du front/overhead squat.',ex:[
+{n:'Hip CARs',tag:'a',yt:Y('hip CARs FRC controlled articular rotations'),
+why:'<strong>Pourquoi :</strong> le meilleur point de départ pour gagner de la mobilité de hanche ACTIVE. Tu fais bouger l\'articulation dans toute son amplitude, ce qui nourrit la capsule et révèle tes zones de blocage. Base de la méthode FRC.',
+howto:'À quatre pattes (ou debout sur une jambe, main à un mur). Lève une jambe et dessine le plus GRAND cercle possible avec le genou, en gardant le tronc parfaitement immobile (le bassin ne bouge pas). Très lent. Le genou monte vers la poitrine → s\'ouvre sur le côté → part en arrière → revient. Puis sens inverse.',
+cue:'Lenteur maximale = efficacité maximale. Si le bassin bouge, réduis l\'amplitude.',
+tgs:['Capsule hanche','Mobilité active','Conscience'],
+weeks:Wk([[1,'2 cercles/sens/jambe · très lent','Note les zones qui "accrochent"'],[2,'3 cercles/sens/jambe'],[3,'3/sens · amplitude +'],[4,'4/sens/jambe'],[5,'4/sens · résistance cheville élastique légère'],[6,'4/sens · amplitude max']])},
+
+{n:'90/90 Hip Switch + Lift-Off',tag:'a',yt:Y('90 90 hip switch lift off mobility'),
+why:'<strong>Pourquoi :</strong> LE drill n°1 pour la mobilité de hanche dans les deux rotations (interne ET externe) en même temps. Le lift-off ajoute de la FORCE dans l\'amplitude — c\'est ce qui rend les gains permanents et transférables au déhanché.',
+howto:'Assis au sol, une jambe devant pliée à 90°, l\'autre derrière à 90°, les deux genoux au sol. Pivote les deux jambes ensemble pour passer de l\'autre côté, tronc droit. Pour le lift-off : reste d\'un côté et décolle le genou arrière de 2-3 cm en contractant la hanche, tiens.',
+cue:'Bloc yoga sous la fesse qui décolle si besoin. Le côté raide prend 1 rep de plus.',
+tgs:['Rotation interne','Rotation externe','Force amplitude'],
+weeks:Wk([[1,'8 transitions lentes','Bloc sous la fesse si besoin'],[2,'8 transitions + 2 lift-off/côté (2s)'],[3,'10 transitions + 3 lift-off/côté (3s)'],[4,'8 transitions + lift-off 3×5s/côté'],[5,'+ inclinaison tronc avant sur le tibia (10s/côté)'],[6,'PAILs/RAILs : pousse le tibia au sol 10s, puis tire le genou arrière 10s/côté']])},
+
+{n:'Cossack Squat',tag:'a',yt:Y('cossack squat mobility tutorial'),
+why:'<strong>Pourquoi :</strong> déverrouille la hanche latéralement (abduction profonde + adducteurs + cheville). C\'est la base du déhanché latéral, des angles en boxe, des low kicks, et ça ouvre ton squat profond.',
+howto:'Pieds larges (1,5× épaules), pointes vers l\'extérieur. Descends latéralement sur une jambe en pliant le genou, l\'autre jambe tendue (pied à plat ou pointe au plafond). Garde le talon d\'appui au sol et le tronc le plus droit possible. Remonte et change.',
+cue:'Tiens-toi à un appui les 2 premières semaines. Le KB en contrepoids aide à descendre droit.',
+tgs:['Adducteurs','Abduction hanche','Cheville'],
+weeks:Wk([[1,'Assisté (appui main) 5/côté · 2s en bas'],[2,'Assisté 5/côté · 3s en bas'],[3,'Sans appui (PDC) 5/côté · 3s'],[4,'KB 8kg goblet 5/côté'],[5,'KB goblet 5/côté · 5s tenu en bas'],[6,'Flow cossack-to-cossack : 10 transitions basses sans remonter']])},
+
+{n:'Cuban Hip Walk (Déhanché)',tag:'a',yt:Y('cuban hip walk salsa hip dissociation'),
+why:'<strong>Pourquoi :</strong> C\'EST ton exercice déhanché. Il entraîne la dissociation hanche/épaules — le bassin bouge pendant que le haut reste fixe. Transfert direct vers la salsa (cuban motion) ET les esquives/slips en boxe. L\'inverse exact de ton corps raide actuel.',
+howto:'Phase 1 : debout, fais des cercles de bassin amples (épaules fixes). Puis déhanché latéral sur place (pousse une hanche sur le côté, puis l\'autre). Progression : marche en avant en exagérant le déhanché à chaque pas, ÉPAULES FACE DEVANT qui ne tournent pas.',
+cue:'Filme-toi de profil/face : tu verras ton amplitude réelle. Les épaules ne bougent pas — seul le bassin travaille.',
+tgs:['Dissociation pelvienne','Déhanché','Transfert salsa/combat'],
+weeks:Wk([[1,'Cercles de bassin debout 8/sens + déhanché latéral 10/côté'],[2,'Déhanché latéral 12/côté + initiation marche'],[3,'Cuban walk avant 30s'],[4,'Cuban walk avant + arrière, épaules fixes 40s'],[5,'Cuban walk + opposition du tronc (épaules tournent à l\'inverse) 40s'],[6,'Cuban walk fluide 2×40s · amplitude max']])},
+
+{n:'Frog Rock → Pancake',tag:'a',yt:Y('frog stretch pancake adductor mobility'),
+why:'<strong>Pourquoi :</strong> ouvre la hanche en abduction profonde et les adducteurs longs. Base du squat sumo, des positions ouvertes au sol (MMA) et de la souplesse générale du bas du corps.',
+howto:'Frog : à quatre pattes, genoux écartés au max, pieds vers l\'extérieur, tibias au sol. Bascule les fesses vers les talons puis reviens. Pancake (progression) : assis jambes écartées tendues, penche le tronc vers l\'avant dos droit.',
+cue:'Jamais de douleur au genou ou à l\'aine. Inconfort d\'étirement seulement.',
+tgs:['Adducteurs profonds','Ouverture hanche'],
+weeks:Wk([[1,'Frog 12 bascules + 30s tenu'],[2,'Frog 12 bascules + 40s tenu'],[3,'Frog + élastique léger genoux 40s'],[4,'90/90 + inclinaison avant 45s/côté'],[5,'Pancake assisté (dos au mur) 2×45s'],[6,'Pancake 2×60s · cherche le tronc vers l\'avant']])}
+]},
+
+// ===== JOUR 2 — DOS & SYMÉTRIE =====
+{day:2,nm:'DOS & SYMÉTRIE',foc:'La racine de ta douleur droite : rééquilibrer le bassin, réveiller le moyen fessier, blinder le port de charge. Aucun exercice ne doit reproduire ta douleur.',ex:[
+{n:'Reset QL + 90/90 Respiration',tag:'b',yt:Y('quadratus lumborum release 90 90 breathing PRI'),
+why:'<strong>Pourquoi :</strong> relâche le carré des lombes (muscle clé de ta douleur, raccourci par tes appuis asymétriques) puis remet le bassin en position neutre symétrique en activant le core profond. Le "reset" qui contrebalance ta posture.',
+howto:'Foam roller sous le flanc, juste au-dessus de la crête iliaque, 1 min/côté (le droit sera plus sensible). Puis allongé, pieds au mur, hanches+genoux à 90°, bloc entre les genoux : pousse légèrement les pieds, soulève un peu les fesses, inspire 4s par le nez, expire 6-8s lentement en gardant les côtes basses.',
+cue:'À la fin tu dois sentir tes abdos profonds engagés et le bas du dos plat, sans forcer.',
+tgs:['Carré des lombes','Bassin neutre','Core profond'],
+weeks:Wk([[1,'Foam QL 1min/côté + 5 respirations 90/90'],[2,'idem'],[3,'+ reach bras au plafond sur l\'expiration · 5 resp'],[4,'+ reach · 6 resp'],[5,'90/90 + extension jambe alternée (dead bug) 6 resp'],[6,'idem · maîtrise']])},
+
+{n:'Moyen Fessier (Clamshell → Walk)',tag:'b',yt:Y('clamshell band glute medius lateral walk'),
+why:'<strong>Pourquoi :</strong> réveille le moyen fessier, le muscle qui maintient ton bassin horizontal quand tu portes une charge ou tiens sur une jambe. S\'il dort (à cause de tes appuis asymétriques), ton bassin s\'effondre et ta sacro-iliaque droite souffre.',
+howto:'Clamshell : sur le côté, élastique autour des genoux, talons joints, ouvre le genou du dessus sans basculer le bassin en arrière. Walk (progression) : élastique aux chevilles, demi-squat, pas latéraux tension constante.',
+cue:'Commence par le côté faible. Main sur la hanche pour vérifier que le bassin ne bascule pas.',
+tgs:['Moyen fessier','Stabilité bassin'],
+weeks:Wk([[1,'Clamshell 2×15/côté · tempo lent'],[2,'Clamshell 2×15/côté + 3s tenu en haut'],[3,'Clamshell 3×12/côté'],[4,'Lateral walk élastique 3×12 pas/côté'],[5,'Lateral walk position basse 3×15 pas/côté'],[6,'Lateral walk + Pelvic drop 3×10/côté']])},
+
+{n:'Side Plank (McGill)',tag:'b',yt:Y('mcgill side plank progression'),
+why:'<strong>Pourquoi :</strong> l\'exercice validé scientifiquement (protocole McGill) pour renforcer les stabilisateurs latéraux du tronc SANS comprimer les disques. Il entraîne directement la capacité à porter une charge sans que ton tronc parte de travers.',
+howto:'Sur le côté, appui sur l\'avant-bras (coude sous l\'épaule). Genoux pliés (débutant) ou jambes tendues (avancé). Soulève les hanches pour aligner épaule-hanche-genou/pied. Tiens en respirant, bassin haut et stable.',
+cue:'Si un côté est plus faible, ajoute une 4ème série de ce côté. On SYMÉTRISE.',
+tgs:['Obliques','Carré des lombes','Anti-inclinaison'],
+weeks:Wk([[1,'Sur genoux 3×20s/côté'],[2,'Sur genoux 3×25s/côté'],[3,'Sur pieds 3×20s/côté'],[4,'Sur pieds 3×25s/côté'],[5,'Sur pieds + jambe levée 3×20s/côté'],[6,'Sur pieds + reach-through (passe le bras sous le corps) 3×8/côté']])},
+
+{n:'Suitcase Carry',tag:'b',yt:Y('suitcase carry anti lateral flexion kettlebell'),
+why:'<strong>Pourquoi :</strong> l\'antidote DIRECT à ta douleur. Porter une charge d\'un seul côté force tes stabilisateurs latéraux à empêcher ton tronc de pencher — exactement la situation qui te fait mal. Rien dans SHARP ne travaille ça. On reste léger/modéré : c\'est correctif, pas un exo de force.',
+howto:'Un KB dans une main, le long du corps comme une valise. Reste PARFAITEMENT droit : épaules de niveau, pas d\'inclinaison vers le poids, bassin horizontal. En tenue (hold) puis en marche. Engage le tronc comme si tu allais recevoir un coup au ventre.',
+cue:'Filme-toi de face. Même temps/distance des deux côtés. KB 8kg suffit — qualité avant charge.',
+cau:'PAS le mercredi (jour grip de SHARP). Si ton dos est sensible ce jour-là, fais juste le reset 90/90 du J2.',
+tgs:['Anti-inclinaison','Obliques','Port de charge'],
+weeks:Wk([[1,'Hold statique 3×20s/côté · posture parfaite'],[2,'Hold 3×25s/côté'],[3,'Marche 3×20m/côté'],[4,'Marche 3×25m/côté'],[5,'Marche 3×20m + ramassage hip hinge/côté'],[6,'Hinge-to-carry : ramasse au sol (dos neutre) → marche 20m → repose/côté']])},
+
+{n:'Étirement QL (rééquilibrage)',tag:'b',yt:Y('quadratus lumborum stretch side bend'),
+why:'<strong>Pourquoi :</strong> rééquilibre la longueur du carré des lombes entre gauche et droite. On renforce ce qui est faible (side plank) ET on étire ce qui est court — les deux pour corriger l\'asymétrie.',
+howto:'Assis, jambe droite tendue, gauche pliée par-dessus. Tourne légèrement le tronc, lève le bras droit et penche-toi en allongeant tout le flanc droit (inclinaison latérale). Sens l\'étirement entre les côtes et le bassin.',
+cue:'Fais 2 fois le côté le plus raide (probablement le droit).',
+tgs:['Carré des lombes','Flanc'],
+weeks:Wk([[1,'30s/côté · 2× côté raide'],[2,'30s/côté · 2× côté raide'],[3,'35s/côté'],[4,'35s/côté'],[5,'40s/côté + respiration dans le flanc'],[6,'40s/côté']])}
+]},
+
+// ===== JOUR 3 — CHAÎNE POST. & NERF =====
+{day:3,nm:'CHAÎNE POST. & NERF',foc:'Libérer le nerf sciatique (la vraie cause de tes ischios raides), apprendre le hip hinge, stabiliser la sacro-iliaque. Charge légère — ton vendredi SHARP fait déjà le gros du boulot postérieur.',ex:[
+{n:'Glissement Nerf Sciatique',tag:'c',yt:Y('sciatic nerve flossing glide tutorial'),
+why:'<strong>Pourquoi :</strong> si tes ischios sont raides à cause d\'une tension du nerf sciatique (très probable vu ton profil), les étirer ne sert à RIEN et peut irriter. Le flossing fait coulisser le nerf dans sa gaine pour lui redonner du jeu. LA technique adaptée à ton cas.',
+howto:'Allongé, ramène une cuisse vers toi (hanche 90°), mains derrière. Tends le genou (pied au plafond) PENDANT que tu lèves le menton vers la poitrine, puis plie le genou PENDANT que tu reposes la tête. Les deux bouts du nerf bougent en sens opposé = il glisse sans être étiré.',
+cue:'Mouvement DOUX et fluide, jamais forcé.',
+cau:'Si ça déclenche des picotements dans la jambe, réduis l\'amplitude. On mobilise, on ne provoque pas.',
+tgs:['Nerf sciatique','Mobilité neurale'],
+weeks:Wk([[1,'Allongé 10/jambe · lent'],[2,'Allongé 10/jambe'],[3,'Assis (au bord d\'une chaise) 10/jambe'],[4,'Assis 10/jambe'],[5,'Debout (pied sur chaise basse) 10/jambe'],[6,'Debout 10/jambe']])},
+
+{n:'Ischio PNF Élastique',tag:'c',yt:Y('hamstring PNF contract relax band supine'),
+why:'<strong>Pourquoi :</strong> la méthode "contracter-relâcher" est la plus efficace prouvée pour gagner de l\'amplitude sur les ischios, sans forcer le dos. En contractant avant d\'étirer, tu désactives le réflexe de protection qui te bloque.',
+howto:'Allongé, élastique autour d\'un pied, jambe levée genou tendu. Tire doucement. Puis POUSSE le talon vers le sol contre l\'élastique 5s (contraction ischio), relâche, laisse la jambe monter un peu plus. Bas du dos plaqué tout du long.',
+cue:'Si ça tire DERRIÈRE le genou plutôt que dans le muscle, c\'est le nerf → privilégie le flossing, réduis l\'intensité.',
+tgs:['Ischio-jambiers','PNF'],
+weeks:Wk([[1,'3×8/jambe · contraction 5s'],[2,'3×8/jambe · monte plus haut'],[3,'3×8/jambe · autre jambe tendue au sol'],[4,'3×8/jambe'],[5,'3×6/jambe · vers 80-90°'],[6,'3×6/jambe · amplitude max']])},
+
+{n:'Hip Hinge (Bâton → KB)',tag:'c',yt:Y('hip hinge dowel kettlebell deadlift pattern'),
+why:'<strong>Pourquoi :</strong> LE mouvement que tu rates et qui cause ta douleur au port de charge. Si tu te penches en arrondissant le dos au lieu de basculer les hanches, ta colonne encaisse tout. Tu apprends à dissocier hanche et dos.',
+howto:'Bâton dans le dos, 3 contacts : tête, omoplates, sacrum. Pousse les fesses vers l\'ARRIÈRE, genoux légèrement pliés, tronc qui s\'incline. Les 3 contacts restent (= dos neutre). Progression : KB léger à deux mains, puis single leg RDL.',
+cue:'Perte du contact bas du dos = tu arrondis. Reste léger pendant SHARP.',
+cau:'PAS le jeudi/vendredi (vendredi = chaîne postérieure massive dans SHARP). Idéal le dimanche.',
+tgs:['Charnière de hanche','Dos neutre','Ischios'],
+weeks:Wk([[1,'Bâton 3×10 · tempo 3-1-3'],[2,'Bâton 3×10'],[3,'KB 8kg 3×10'],[4,'KB 8kg 3×10'],[5,'Single leg RDL PDC 3×8/jambe'],[6,'Single leg RDL KB léger 3×8/jambe · bassin horizontal']])},
+
+{n:'Dead Bug + Bird Dog (McGill)',tag:'c',yt:Y('dead bug bird dog mcgill core'),
+why:'<strong>Pourquoi :</strong> le gainage profond anti-extension (dead bug) + anti-rotation (bird dog) qui stabilise ta sacro-iliaque. C\'est un stimulus DIFFÉRENT de tes abdos SHARP (flexion chargée) — complémentaire et prioritaire pour ton dos.',
+howto:'Dead bug : sur le dos, bras+genoux à 90°, bas du dos plaqué, descends bras + jambe opposée sans décoller le dos. Bird dog : à quatre pattes, tends bras + jambe opposée à l\'horizontale, bassin immobile (verre d\'eau sur le bas du dos).',
+cue:'Qualité > quantité. Si le dos décolle (dead bug) ou le bassin tourne (bird dog), réduis l\'amplitude.',
+tgs:['Transverse','Multifides','Anti-rotation'],
+weeks:Wk([[1,'Dead bug 3×8/côté + Bird dog 3×8/côté'],[2,'idem · plus lent'],[3,'Dead bug 3×8 + Bird dog 3×6 (tenu 5s)'],[4,'idem'],[5,'Dead bug + élastique overhead 3×8 + Bird dog dynamique 3×8'],[6,'Dead bug chargé léger 3×8 + Bird dog dynamique 3×8']])},
+
+{n:'Décompression',tag:'c',yt:Y('child pose knees to chest lower back decompression'),
+why:'<strong>Pourquoi :</strong> décompresse la colonne lombaire et active la récupération nerveuse (parasympathique) pour finir la séance. Apaise le dos après une journée assise.',
+howto:'Posture de l\'enfant : à genoux, assieds-toi sur les talons, tronc vers l\'avant, front au sol, respire dans le bas du dos. Puis knees-to-chest : sur le dos, genoux vers la poitrine, berce-toi doucement gauche-droite.',
+cue:'Respiration lente et profonde. C\'est de la récup, pas de la performance.',
+tgs:['Décompression lombaire','Détente'],
+weeks:Wk([[1,'Enfant 1min + knees-to-chest 30s'],[2,'idem'],[3,'Enfant + étirement latéral 30s/côté'],[4,'idem'],[5,'Séquence complète 2min'],[6,'Séquence complète 2min']])}
+]},
+
+// ===== JOUR 4 — FLOW & OVERHEAD (OPT) =====
+{day:4,nm:'FLOW & OVERHEAD',opt:true,foc:'Optionnel. Mobilité générale, rotation thoracique (combat + salsa + décharge lombaire), et overhead pour ton front/overhead squat. Récup active.',ex:[
+{n:'Nerve Floss + Cat-Cow',tag:'d',yt:Y('sciatic floss cat cow mobility routine'),
+why:'<strong>Pourquoi :</strong> entretien neural + spinal. Plus tu mobilises le nerf et la colonne régulièrement, plus tes gains tiennent. À faire même les jours off si ton dos est raide.',
+howto:'Nerve floss 8/jambe (comme J3). Puis cat-cow doux 8 cycles : inspire en creusant, expire en arrondissant, lent et confortable.',
+cue:'Routine d\'ouverture douce. Aucune contrainte.',
+tgs:['Nerf','Mobilité spinale'],
+weeks:Wk([[1,'Floss 8/jambe + Cat-cow 8'],[2,'idem'],[3,'idem'],[4,'idem'],[5,'idem'],[6,'idem']])},
+
+{n:'World\'s Greatest Stretch',tag:'d',yt:Y('worlds greatest stretch tutorial'),
+why:'<strong>Pourquoi :</strong> si tu ne devais garder qu\'UN exercice de mobilité, ce serait celui-ci. Il touche en un seul flow le psoas, les ischios, les adducteurs, la rotation thoracique et la cheville. Échauffement parfait avant tes runs ou tes WODs.',
+howto:'Fente avant, genou arrière au sol. Main intérieure au sol, coude vers le sol (2s). Ouvre le bras vers le plafond en tournant le tronc, suis la main (3s). Tends la jambe avant, fesses au ciel (3s). Reviens, change de côté.',
+cue:'Fluide et contrôlé, amplitude croissante.',
+tgs:['Hanche','Thoracique','Ischio','Cheville'],
+weeks:Wk([[1,'4/côté'],[2,'5/côté'],[3,'5/côté · 5s par position'],[4,'5/côté'],[5,'5/côté · amplitude max'],[6,'5/côté']])},
+
+{n:'Rotation Thoracique',tag:'d',yt:Y('open book thoracic rotation dowel band'),
+why:'<strong>Pourquoi :</strong> un thoracique qui tourne décharge tes lombaires de toute la rotation (ton dos te remerciera) ET génère la puissance des frappes circulaires en boxe + le déhanché en salsa (dissociation haut/bas).',
+howto:'Open book : sur le côté, genoux 90° empilés, bras superposés devant, ouvre le bras du dessus vers l\'arrière en suivant la main, genoux immobiles. Progression : à genoux avec un bâton sur les épaules, ou avec élastique pour la résistance.',
+cue:'Le bassin/les genoux ne bougent pas. Seul le haut du dos tourne.',
+tgs:['Rotation thoracique','Dissociation haut/bas'],
+weeks:Wk([[1,'Open book 8/côté'],[2,'Open book 8/côté · 3s tenu'],[3,'Bâton à genoux 8/côté'],[4,'Bâton à genoux 8/côté'],[5,'Élastique résistance 8/côté'],[6,'Élastique 8/côté · 3s tenu']])},
+
+{n:'Overhead : Wall Slide + Pass-Through',tag:'d',yt:Y('wall slide shoulder pass through dowel overhead mobility'),
+why:'<strong>Pourquoi :</strong> ouvre l\'épaule et le thoracique pour ton front squat / overhead squat propre (objectif haltéro) et le clinch en boxe thaï. Mesure et améliore ta mobilité overhead.',
+howto:'Wall slide : dos au mur, bras en "cactus", glisse les bras vers le haut en gardant le contact mur. Pass-through : bâton à deux mains prise large, passe-le par-dessus la tête jusqu\'aux fesses sans plier les coudes (réduis la prise progressivement).',
+cue:'Si tu perds le contact mur ou dois plier les coudes, c\'est ton info de progression — pas un échec.',
+tgs:['Mobilité épaule','Extension thoracique','Overhead'],
+weeks:Wk([[1,'Wall slide 3×10 + Pass-through 3×10'],[2,'idem · prise pass-through plus serrée'],[3,'idem'],[4,'+ OH squat au bâton 3×5'],[5,'OH squat bâton 3×5 · profond'],[6,'OH squat haltères 2kg 3×5']])},
+
+{n:'Pigeon + Décompression',tag:'d',yt:Y('pigeon pose hip release'),
+why:'<strong>Pourquoi :</strong> étirement profond du piriforme et des rotateurs externes — zones qui se contractent après tes runs et tes sauts (SHARP en met beaucoup). Termine en récupération.',
+howto:'À quatre pattes, amène le genou droit vers le poignet droit, tibia en diagonale. Étends la jambe gauche derrière (cuisse au sol). Hanches carrées. Descends le tronc vers l\'avant. Puis décompression dos (knees-to-chest).',
+cue:'Si le genou avant tire, rapproche le tibia de toi. Jamais de douleur au genou.',
+tgs:['Piriforme','Rotateurs externes','Récup'],
+weeks:Wk([[1,'Pigeon 60s/côté'],[2,'Pigeon 75s/côté'],[3,'Pigeon 90s/côté'],[4,'Pigeon 90s/côté'],[5,'Pigeon profond (avant-bras au sol) 90s/côté'],[6,'Pigeon 2min/côté']])}
+]}
+];
+
+// ============ TESTS ============
+var TESTS=[
+{id:'orteils',n:'Toucher les orteils',u:'cm',d:'Debout, genoux tendus, hip hinge dos droit. Distance doigts-sol (+ au-dessus, − sol dépassé).',ph:'+20'},
+{id:'slr',n:'Lever jambe tendue (D/G)',u:'° D/G',d:'Allongé, lève une jambe tendue. Angle de chaque jambe. But : réduire l\'écart D/G.',ph:'60/70'},
+{id:'sideplank',n:'Side Plank (D/G)',u:'s D/G',d:'Tenue max de chaque côté. But : symétrie + progression.',ph:'30/40'},
+{id:'balance',n:'Équilibre yeux fermés (D/G)',u:'s D/G',d:'Sur une jambe, yeux fermés. Révèle ton asymétrie.',ph:'10/18'},
+{id:'dehanche',n:'Déhanché (auto-éval)',u:'/10',d:'Cuban hip walk filmé : note la fluidité + amplitude du déhanché (0 = bloqué, 10 = fluide).',ph:'3'},
+{id:'douleur',n:'Douleur dos (port de charge)',u:'/10',d:'Lors d\'un port de charge typique. 0 = aucune. Le marqueur le plus important.',ph:'5'},
+{id:'posture',n:'Conscience posturale',u:'/10',d:'Sur la journée, à quel point tu as tenu une posture symétrique (assis/debout). 10 = parfait.',ph:'4'}
+];
+
+// ============ RENDER ============
+function render(){var a=document.getElementById('app'),bk=document.getElementById('bkB'),tt=document.getElementById('tT'),ph=document.getElementById('phB');
+bk.classList.toggle('hd',S.p==='intro');ph.classList.toggle('hd',S.p==='intro'||S.p==='goals');
+if(S.p==='intro'){tt.textContent='SHARP MOBILITY';a.innerHTML=rI()}
+else if(S.p==='goals'){tt.textContent='TESTS & OBJECTIFS';a.innerHTML=rG()}
+else if(S.p==='weeks'){tt.textContent='SEMAINES';a.innerHTML=rWk()}
+else if(S.p==='days'){tt.textContent='SEMAINE '+S.w;ph.textContent=PH[S.w];a.innerHTML=rDs()}
+else if(S.p==='day'){tt.textContent='S'+S.w+' · '+DN[S.d];ph.textContent=PH[S.w];a.innerHTML=rD()}}
+
+function rI(){return '<div class="fi"><div class="ih"><h1>SHARP MOBILITY</h1><div class="su">6 semaines · 3 phases · correctif + mobilité</div><div class="tg">EN PARALLÈLE DE SHARP</div></div>'+
+'<div class="is warn"><h3>⚠ AVANT DE COMMENCER</h3><p>Protocole pour une douleur lombaire <b>non-irradiante</b> (entre bas du dos et fesse, droite). Si la douleur descend dans la jambe, ou si apparaissent picotements/engourdissements/faiblesse → arrête et consulte un kiné. Inconfort d\'étirement OK, douleur aiguë jamais.</p></div>'+
+'<div class="is"><h3>◆ OBJECTIFS CIBLÉS</h3><ul><li><b>Mobilité hanche 3D</b> + <b>déhanché</b> (salsa, combat, front/OH squat) — Jour 1</li><li><b>Douleur dos droite + asymétrie</b> (QL, moyen fessier, port de charge) — Jour 2</li><li><b>Ischios raides + nerf sciatique</b> + hip hinge — Jour 3</li><li><b>Overhead + rotation + souplesse générale</b> — Jour 4 (opt)</li></ul></div>'+
+'<div class="is"><h3>◆ STRUCTURE</h3><ul><li><b>3 séances/sem</b> + 1 optionnelle · jours flexibles (fais les 3 dans la semaine)</li><li><b>~15 min</b> par séance</li><li><b>6 semaines · 3 phases :</b> Activation → Mobilité active → Intégration</li></ul></div>'+
+'<div class="is"><h3>◆ FOCUS</h3><div class="ag"><div class="ai2">HANCHE 3D</div><div class="ai2">DÉHANCHÉ</div><div class="ai2">DOS</div><div class="ai2">ASYMÉTRIE</div><div class="ai2">NERF</div><div class="ai2">ISCHIOS</div><div class="ai2">PORT CHARGE</div><div class="ai2">OVERHEAD</div><div class="ai2">CORE PROF.</div></div></div>'+
+'<div class="is"><h3>◆ CALAGE AVEC SHARP</h3><ul><li><b>Jour 1</b> (hanche) → lundi ou mardi · n\'épuise pas les jambes</li><li><b>Jour 2</b> (dos + carry) → mardi ou dimanche · <b>JAMAIS le mercredi</b> (grip SHARP)</li><li><b>Jour 3</b> (postérieur + hinge) → <b>dimanche idéal</b> · loin du vendredi (chaîne post. massive)</li><li><b>Jour 4</b> (flow) → jeudi ou samedi, au feeling</li></ul></div>'+
+'<div class="is"><h3>◆ CHARGE LÉGÈRE = VOLONTAIRE</h3><p>Tu es en sèche avec un gros volume SHARP. Cette mobilité reste <b>légère en charge</b> exprès (KB 8kg max, holds, élastiques, neural) pour ne pas concurrencer ta récup. SHARP fait le gros du travail de force. Ici on corrige et on mobilise.</p></div>'+
+'<div class="is"><h3>◆ LA RÈGLE QUI CHANGE TOUT</h3><p>Aucun exercice ne compensera 8h d\'asymétrie. Traque ta posture : <b>assis</b> = deux ischions posés, pas d\'avachissement ni de bascule. <b>Debout</b> = poids sur les DEUX pieds. C\'est 80% du résultat.</p></div>'+
+'<button class="sb" onclick="nav(\'weeks\')">PROGRAMME →</button>'+
+'<button class="sb alt" onclick="nav(\'goals\')">TESTS & OBJECTIFS →</button></div>'}
+
+function rG(){var h='<div class="fi"><div class="is"><h3>◆ TESTS DE PROGRESSION</h3><p>Fais ces tests en <b>S1, S3 et S6</b>. Les tests D/G mesurent ton asymétrie — l\'objectif est de réduire l\'écart.</p></div>';
+TESTS.forEach(function(t){var hist=gT(t.id);h+='<div class="is"><h3>'+t.n+'</h3><p style="margin-bottom:8px">'+t.d+'</p>'+
+'<div style="display:flex;gap:6px;align-items:flex-end"><div style="flex:2"><div style="font-size:10px;color:var(--t2);margin-bottom:3px;font-family:Oswald">VALEUR ('+t.u+')</div><input class="tin" id="tv_'+t.id+'" placeholder="'+t.ph+'"></div><div style="flex:1"><div style="font-size:10px;color:var(--t2);margin-bottom:3px;font-family:Oswald">SEMAINE</div><input class="tin" id="tw_'+t.id+'" placeholder="'+S.w+'" value="'+S.w+'"></div><button class="sb" style="flex:1;margin:0;padding:9px;font-size:12px" onclick="saveTest(\''+t.id+'\')">OK</button></div>';
+if(hist.length){h+='<div style="margin-top:10px">';hist.forEach(function(e){h+='<div class="thr"><span>S'+e.w+'</span><span style="color:var(--a);font-family:Oswald;font-weight:600">'+e.v+' '+t.u+'</span><span>'+e.dt+'</span></div>'});h+='</div>'}
+h+='</div>'});
+h+='<button class="sb" style="margin-top:16px" onclick="nav(\'weeks\')">PROGRAMME →</button></div>';return h}
+
+function saveTest(id){var v=document.getElementById('tv_'+id).value.trim();var w=document.getElementById('tw_'+id).value.trim()||S.w;if(!v)return;var hist=gT(id);hist.push({v:v,w:w,dt:new Date().toLocaleDateString('fr-FR')});sT(id,hist);render()}
+
+function rWk(){var h='<div class="fi"><div class="stt">PHASE 1 (S1-2) · PHASE 2 (S3-4) · PHASE 3 (S5-6)</div><div class="wg">';
+for(var w=1;w<=6;w++){var p=phaseOf(w),c=p===2?'p2':p===3?'p3':'';var alldone=weekDone(w);h+='<div class="wc '+c+'" onclick="nav(\'days\',{w:'+w+'})">'+(alldone?'<div class="wdk">✓</div>':'')+'<div class="wn">S'+w+'</div><div class="wl">'+PH[w].split(' · ')[1]+'</div></div>'}
+return h+'</div></div>'}
+
+function dayDone(w,d){var D=DAYS.find(function(x){return x.day===d});if(!D)return false;return D.ex.every(function(e,ei){return gCk(w,d,ei)})}
+function weekDone(w){return dayDone(w,1)&&dayDone(w,2)&&dayDone(w,3)}
+
+function rDs(){var h='<div class="fi">';if(BF[S.w])h+='<div class="br"><h3>◆ BRIEFING S'+S.w+'</h3><p>'+BF[S.w]+'</p></div>';
+h+='<div class="stt">SÉANCES</div><div class="dg">';
+for(var d=1;d<=4;d++){var D=DAYS.find(function(x){return x.day===d}),dn=dayDone(S.w,d);
+h+='<div class="dc d'+d+'" onclick="nav(\'day\',{w:'+S.w+',d:'+d+'})"><div style="flex:1"><div class="dn">'+DN[d]+(D.opt?' <span class="dopt">OPT</span>':'')+'</div><div class="dd">'+DSUB[d]+'</div></div>'+(dn?'<div class="dk">✓</div>':'')+'</div>'}
+return h+'</div></div>'}
+
+function rD(){var D=DAYS.find(function(x){return x.day===S.d});if(!D)return'';var w=S.w,h='<div class="fi">';
+if(BF[w]&&S.d===1)h+='<div class="br"><h3>◆ BRIEFING S'+w+'</h3><p>'+BF[w]+'</p></div>';
+h+='<div class="fb2 d'+S.d+'"><div class="fl">'+DN[S.d]+(D.opt?' · OPTIONNEL':'')+' · '+PH[w]+'</div><div class="ft2"><b style="color:var(--t)">'+D.nm+'</b> — '+D.foc+'</div></div>';
+var allck=D.ex.every(function(e,ei){return gCk(w,S.d,ei)});
+h+='<div class="scc'+(allck?' on':'')+'" id="scc"><div class="si2">✓</div><div class="st2">'+D.nm+' TERMINÉ</div></div>';
+D.ex.forEach(function(ex,ei){var wk=ex.weeks[w];if(!wk)return;var id='e'+ei,op=S.oEx===id,ck=gCk(w,S.d,ei);
+var tl=ex.tag==='a'?'HANCHE':ex.tag==='b'?'DOS':ex.tag==='c'?'POST/NERF':'FLOW';
+h+='<div class="ec'+(ck?' done':'')+(op?' op':'')+'" id="c'+id+'">';
+h+='<div class="eh"><div class="eck" onclick="toggleCk('+w+','+S.d+','+ei+',event)"><svg viewBox="0 0 24 24"><polyline points="4 12 10 18 20 6"/></svg></div>';
+h+='<div class="ei2" onclick="tEx(\''+id+'\')"><div class="en">'+ex.n+'</div><div class="erx">'+wk.rx+'</div></div>';
+h+='<div class="eX" onclick="tEx(\''+id+'\')">▾</div></div>';
+h+='<div class="eb'+(op?' op':'')+'" id="'+id+'">';
+if(ex.why)h+='<div class="why">'+ex.why+'</div>';
+h+='<div class="est">COMMENT FAIRE</div><div class="ht">'+ex.howto+'</div>';
+if(ex.cue)h+='<div class="cu">💡 '+ex.cue+'</div>';
+if(ex.cau)h+='<div class="cau">⚠ '+ex.cau+'</div>';
+if(ex.tgs){h+='<div class="tgs">';ex.tgs.forEach(function(t){h+='<span class="tg2">'+t+'</span>'});h+='</div>'}
+h+='<div class="rx2"><div class="lb">S'+w+' · '+PH[w].split(' · ')[1]+'</div><div class="rv">'+wk.rx+'</div>'+(wk.note?'<div class="nt">'+wk.note+'</div>':'')+'</div>';
+if(ex.yt)h+='<a href="'+ex.yt+'" target="_blank" class="evid">▶ Voir la vidéo</a>';
+var cn=gN(w,S.d,ei);h+='<textarea class="ln" placeholder="Notes (ressenti, amplitude, douleur 0-10...)" onchange="sN('+w+','+S.d+','+ei+',this.value)">'+cn+'</textarea>';
+h+='</div></div>'});
+h+='<button class="cb exp" onclick="exportSession('+w+','+S.d+')">↗ EXPORTER POUR ANALYSE</button>';
+return h+'</div>'}
+
+function toggleCk(w,d,ei,ev){ev.stopPropagation();var cur=gCk(w,d,ei);sCk(w,d,ei,!cur);
+var D=DAYS.find(function(x){return x.day===d});var card=document.getElementById('ce'+ei);if(card)card.classList.toggle('done',!cur);
+var allck=D.ex.every(function(e,i){return gCk(w,d,i)});var scc=document.getElementById('scc');if(scc)scc.classList.toggle('on',allck)}
+
+function exportSession(w,d){var D=DAYS.find(function(x){return x.day===d});if(!D)return;var dt=new Date();var dateStr=dt.toLocaleDateString('fr-FR',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+var r='━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n◆ RAPPORT — SHARP MOBILITY\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n'+dateStr+'\nSemaine '+w+'/6 · '+DN[d]+' · '+D.nm+'\nPhase : '+PH[w]+'\n\n──── EXERCICES ────\n\n';
+var done=0,tot=0;
+D.ex.forEach(function(ex,ei){var wk=ex.weeks[w];if(!wk)return;tot++;var ck=gCk(w,d,ei);if(ck)done++;
+r+=(ck?'✅':'⬜')+' '+ex.n+'\n   '+wk.rx+'\n';var cn=gN(w,d,ei);if(cn)r+='   📝 '+cn+'\n';r+='\n'});
+r+='──── STATS ────\n\nFait : '+done+'/'+tot+' ('+Math.round(done/tot*100)+'%)\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nColle dans Claude : "Analyse ma séance mobilité"\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n';
+if(navigator.share){navigator.share({title:'SHARP MOBILITY S'+w+' '+DN[d],text:r}).catch(function(){cpExp(r)})}else{cpExp(r)}}
+function cpExp(r){if(navigator.clipboard){navigator.clipboard.writeText(r).then(function(){alert('Rapport copié ! Colle-le dans Claude.')}).catch(function(){fbCp(r)})}else{fbCp(r)}}
+function fbCp(r){var t=document.createElement('textarea');t.value=r;t.style.position='fixed';t.style.left='-9999px';document.body.appendChild(t);t.select();try{document.execCommand('copy');alert('Copié !')}catch(e){prompt('Copie manuelle :',r)}document.body.removeChild(t)}
+
+render();
+</script>
+</body></html>
